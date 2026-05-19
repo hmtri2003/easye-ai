@@ -44,6 +44,12 @@ backend/app/services/__pycache__/
 **/__pycache__/
 *.pyc
 
+# Agent markdown files
+AGENTS.md
+CLAUDE.md
+commit.bat
+push.bat
+
 # vercel
 .vercel
 
